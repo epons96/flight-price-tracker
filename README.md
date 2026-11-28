@@ -17,8 +17,9 @@ answers:
    `data/prices-YYYY-MM.csv`.
 2. Once a day [analyze.py](analyze.py) reads the whole history and rebuilds `report/`, and
    [notify.py](notify.py) sends a digest to Telegram if it is set up.
-3. Every run is logged in `data/runs.csv` (prices found, errors…). If a run gets no price at all
-   it fails and GitHub sends an email.
+3. Every run is logged in `data/runs.csv` (prices found, errors…). If three runs in a row get no
+   price at all, the workflow fails and GitHub sends an email (a single empty run happens now and
+   then and the next one recovers).
 
 To trigger a run by hand: **Actions → Track prices → Run workflow**.
 
@@ -84,5 +85,7 @@ python analyze.py                 # rebuilds report/
   and GitHub rounds every job up to the minute).
 - **Google throttling:** from GitHub's servers Google randomly returns empty results for some
   dates, so `track.py` retries empty dates in up to three passes, each slower than the last.
-- If Google changes its page format, `track.py` stops getting prices and the workflow fails;
-  `fast-flights` or the parsing will need updating.
+- If Google changes its page format, `track.py` stops getting prices and, after three runs, the
+  workflow fails; `fast-flights` or the parsing will need updating.
+- **Taxes and fees:** when they change, every fare moves by the same small amount at once. The
+  report doesn't count that as a price change, so it doesn't skew when fares move.

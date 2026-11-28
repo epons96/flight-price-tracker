@@ -24,6 +24,9 @@ URL = "https://www.google.com/travel/flights"
 COOKIES = {"SOCS": "CAI"}
 PASSES = (6, 2, 2)  # threads per pass; later passes only retry the dates that came back empty
 RETRIES = 2
+# Now and then Google answers a whole run with empty results and the next run is fine again, so
+# the workflow (and GitHub's email) only fails once this many runs in a row got no price at all.
+FAIL_AFTER_EMPTY_RUNS = 3
 
 PRICE_FIELDS = ["checked_utc", "checked_local", "airline", "airline_name", "outbound_date", "return_date",
                 "stay", "price", "currency", "outbound_stops", "options"]
@@ -114,6 +117,20 @@ def append_csv(path, fields, rows):
         w.writerows(rows)
 
 
+def empty_runs_in_a_row(path):
+    """How many of the latest runs logged in runs.csv got no price for any airline."""
+    priced = {}
+    with path.open(newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            priced[r["checked_utc"]] = priced.get(r["checked_utc"], 0) + int(r["priced"])
+    count = 0
+    for checked in sorted(priced, reverse=True):
+        if priced[checked]:
+            break
+        count += 1
+    return count
+
+
 def main():
     cfg = settings.load()
     now = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
@@ -166,9 +183,13 @@ def main():
               f"at {cheapest['price']} {cheapest['currency']}")
     for e in errors[:5]:
         print("  error:", e)
-    # The window always has some priced flight: none at all means Google is blocking us or changed its format.
+    # The window always has some priced flight: none at all means Google is blocking us or changed
+    # its format, unless it is one of its occasional empty runs.
     if not rows:
-        sys.exit(1)
+        empty = empty_runs_in_a_row(DATA / "runs.csv")
+        print(f"  No price at all: {empty} run(s) in a row (fails from {FAIL_AFTER_EMPTY_RUNS})")
+        if empty >= FAIL_AFTER_EMPTY_RUNS:
+            sys.exit(1)
 
 
 if __name__ == "__main__":

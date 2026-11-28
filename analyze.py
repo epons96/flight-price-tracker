@@ -24,6 +24,10 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 KEY = ["airline", "outbound_date", "return_date"]
 # A change seen after a longer gap (missed runs) cannot be pinned to a specific hour.
 MAX_GAP = pd.Timedelta(hours=3)
+# Taxes and fees move every fare at once by the same small amount (+1 on every date on 2026-11-17).
+# That is not a fare change, and counting it would bury the hours at which fares really move.
+FEE_SHIFT_MAX_PCT = 2  # at most this much of the price...
+FEE_SHIFT_MIN_SHARE = 0.5  # ...by the same amount on at least this share of the airline's dates that day
 # Below these, the report shows the data but draws no conclusions.
 MIN_CHANGES = 20
 MIN_DAYS_BY_HOUR = 3
@@ -78,7 +82,18 @@ def detect_changes(df):
     c["delta"] = c["price"] - c["previous"]
     c["pct"] = c["delta"] / c["previous"] * 100
     c["precise"] = (c["checked"] - c["previous_check"]) <= MAX_GAP
-    return c
+    return c[~fee_shift(df, c)]
+
+
+def fee_shift(df, changes):
+    """Which changes are a tax or fee adjustment rather than a fare change: the same small amount
+    on most of the airline's dates on the same day."""
+    seen = (df.assign(day=df["checked"].dt.date).drop_duplicates(KEY + ["day"])
+            .groupby(["airline", "day"]).size())
+    c = changes.assign(day=changes["checked"].dt.date)
+    same = c.groupby(["airline", "day", "delta"])["delta"].transform("size")
+    share = same / seen.reindex(pd.MultiIndex.from_frame(c[["airline", "day"]])).to_numpy()
+    return (c["pct"].abs() <= FEE_SHIFT_MAX_PCT) & (share >= FEE_SHIFT_MIN_SHARE)
 
 
 def current_prices(df):
@@ -315,7 +330,8 @@ def report(data, out):
 
     md += ["## When do prices change?", "",
            "When each rise or drop was detected (local time). Only changes seen less than 3 hours "
-           "after the previous check count.", ""]
+           "after the previous check count, and not tax or fee adjustments (the same small amount "
+           "on most dates at once).", ""]
     if len(precise):
         md += [figure(charts, "changes-by-hour", "Price rises and drops by hour of the day",
                       draw_changes(list(rises_h), list(drops_h), [f"{h:02}:00" for h in range(24)], step=2)), "",
