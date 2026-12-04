@@ -1,29 +1,29 @@
 # Flight prices
 Round trip, 14-day stay, 1 adult, economy. Prices from Google Flights.
 
-_Updated 2026-12-03 07:46 (local time) · 865 checks since 2026-10-27 · 1975 price changes detected._
+_Updated 2026-12-04 07:34 (local time) · 889 checks since 2026-10-27 · 2040 price changes detected._
 
 ## Summary
 
-- **Cheapest right now: €815** with Air Europa, Mon 26 Apr 27 → Mon 10 May 27.
-- **Cheapest hour to check:** 07:00, on average -0.2% against that day's median price (37 days of data).
+- **Cheapest right now: €815** with Air Europa, Tue 13 Apr 27 → Tue 27 Apr 27.
+- **Cheapest hour to check:** 07:00, on average -0.2% against that day's median price (38 days of data).
 - **When prices change:** most drops are detected at 01:00 and most rises at 13:00; by weekday, drops peak on Wednesdays and rises on Wednesdays.
-- **Changes with a reliable time:** 1129 rises and 736 drops over 38 days of tracking.
+- **Changes with a reliable time:** 1156 rises and 763 drops over 39 days of tracking.
 
 ## Cheapest dates right now
 
 | Departure | Return | Airline | Price | Lowest seen | Highest seen |
 |---|---|---|---|---|---|
+| Tue 13 Apr 27 | Tue 27 Apr 27 | Air Europa | **€815** | €814 | €815 |
+| Wed 14 Apr 27 | Wed 28 Apr 27 | Air Europa | **€815** | €814 | €850 |
+| Thu 22 Apr 27 | Thu 6 May 27 | Air Europa | **€815** | €814 | €815 |
+| Fri 23 Apr 27 | Fri 7 May 27 | Air Europa | **€815** | €814 | €815 |
 | Mon 26 Apr 27 | Mon 10 May 27 | Air Europa | **€815** | €814 | €815 |
 | Thu 29 Apr 27 | Thu 13 May 27 | Air Europa | **€815** | €814 | €815 |
-| Thu 13 May 27 | Thu 27 May 27 | Air Europa | **€815** | €814 | €815 |
-| Fri 21 May 27 | Fri 4 Jun 27 | Air Europa | **€815** | €814 | €815 |
-| Wed 26 May 27 | Wed 9 Jun 27 | Air Europa | **€815** | €814 | €815 |
-| Tue 1 Jun 27 | Tue 15 Jun 27 | Air Europa | **€815** | €814 | €815 |
-| Fri 4 Jun 27 | Fri 18 Jun 27 | Air Europa | **€815** | €814 | €815 |
-| Sat 19 Jun 27 | Sat 3 Jul 27 | Air Europa | **€815** | €814 | €815 |
-| Tue 22 Jun 27 | Tue 6 Jul 27 | Air Europa | **€815** | €814 | €815 |
-| Sun 25 Apr 27 | Sun 9 May 27 | Air Europa | **€850** | €849 | €850 |
+| Fri 30 Apr 27 | Fri 14 May 27 | Air Europa | **€815** | €814 | €815 |
+| Sun 2 May 27 | Sun 16 May 27 | Air Europa | **€815** | €814 | €815 |
+| Fri 7 May 27 | Fri 21 May 27 | Air Europa | **€815** | €814 | €815 |
+| Sun 9 May 27 | Sun 23 May 27 | Air Europa | **€815** | €814 | €815 |
 
 ## Price by departure date
 
@@ -33,13 +33,13 @@ _Updated 2026-12-03 07:46 (local time) · 865 checks since 2026-10-27 · 1975 pr
 
 | Departure day | Airline | Average | Cheapest | Departures |
 |---|---|---|---|---|
-| Monday | Air Europa | €1,457 | €815 | 3 |
-| Tuesday | Air Europa | €1,084 | €815 | 4 |
-| Wednesday | Air Europa | €994 | €815 | 4 |
-| Thursday | Air Europa | €1,051 | €815 | 5 |
-| Friday | Air Europa | €815 | €815 | 2 |
-| Saturday | Air Europa | €1,355 | €815 | 2 |
-| Sunday | Air Europa | €1,234 | €850 | 4 |
+| Monday | Air Europa | €1,203 | €815 | 33 |
+| Tuesday | Air Europa | €1,016 | €815 | 20 |
+| Wednesday | Air Europa | €1,187 | €815 | 33 |
+| Thursday | Air Europa | €1,015 | €815 | 19 |
+| Friday | Air Europa | €869 | €815 | 17 |
+| Saturday | Air Europa | €1,033 | €815 | 29 |
+| Sunday | Air Europa | €1,229 | €815 | 33 |
 
 _Averages mix seasons: a day that only has flights in low season looks cheaper on average even if it isn't within the same week._
 
@@ -68,21 +68,20 @@ Median of how far above its own minimum each flight is, by days left before depa
 | Detected | Departure | Return | Airline | Before | Now | Change |
 |---|---|---|---|---|---|---|
 | 2026-11-27 16:23 | Sun 29 Nov 26 | Sun 13 Dec 26 | Air Europa | €4,630 | €3,030 | -€1,600 (-34.6%) |
-| 2026-11-26 21:23 | Sun 29 Nov 26 | Sun 13 Dec 26 | Air Europa | €4,630 | €3,445 | -€1,185 (-25.6%) |
 | 2026-11-30 11:24 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €4,215 | €3,030 | -€1,185 (-28.1%) |
 | 2026-11-30 18:23 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €4,215 | €3,030 | -€1,185 (-28.1%) |
 | 2026-12-01 11:29 | Thu 3 Dec 26 | Thu 17 Dec 26 | Air Europa | €4,215 | €3,030 | -€1,185 (-28.1%) |
 | 2026-12-01 20:27 | Sun 6 Dec 26 | Sun 20 Dec 26 | Air Europa | €4,215 | €3,030 | -€1,185 (-28.1%) |
+| 2026-12-04 03:29 | Sun 6 Dec 26 | Sun 20 Dec 26 | Air Europa | €4,215 | €3,030 | -€1,185 (-28.1%) |
 | 2026-12-01 07:46 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €4,215 | €3,435 | -€780 (-18.5%) |
-| 2026-11-26 09:26 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €2,905 | €2,220 | -€685 (-23.6%) |
-| 2026-11-26 20:22 | Mon 7 Dec 26 | Mon 21 Dec 26 | Air Europa | €2,905 | €2,220 | -€685 (-23.6%) |
 | 2026-11-28 00:22 | Wed 9 Dec 26 | Wed 23 Dec 26 | Air Europa | €2,705 | €2,020 | -€685 (-25.3%) |
+| 2026-11-30 11:24 | Mon 7 Dec 26 | Mon 21 Dec 26 | Air Europa | €2,905 | €2,220 | -€685 (-23.6%) |
+| 2026-11-30 20:22 | Thu 10 Dec 26 | Thu 24 Dec 26 | Air Europa | €2,705 | €2,020 | -€685 (-25.3%) |
 
 ## Biggest rises in the last 7 days
 
 | Detected | Departure | Return | Airline | Before | Now | Change |
 |---|---|---|---|---|---|---|
-| 2026-11-26 22:23 | Sun 29 Nov 26 | Sun 13 Dec 26 | Air Europa | €3,445 | €4,630 | €1,185 (+34.4%) |
 | 2026-11-28 19:24 | Sun 29 Nov 26 | Sun 13 Dec 26 | Air Europa | €3,030 | €4,215 | €1,185 (+39.1%) |
 | 2026-11-29 01:45 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €3,030 | €4,215 | €1,185 (+39.1%) |
 | 2026-11-30 16:23 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €3,030 | €4,215 | €1,185 (+39.1%) |
@@ -90,9 +89,10 @@ Median of how far above its own minimum each flight is, by days left before depa
 | 2026-11-30 23:24 | Thu 3 Dec 26 | Thu 17 Dec 26 | Air Europa | €2,905 | €4,090 | €1,185 (+40.8%) |
 | 2026-12-01 14:31 | Sun 6 Dec 26 | Sun 20 Dec 26 | Air Europa | €3,030 | €4,215 | €1,185 (+39.1%) |
 | 2026-12-01 16:29 | Thu 3 Dec 26 | Thu 17 Dec 26 | Air Europa | €2,905 | €4,090 | €1,185 (+40.8%) |
+| 2026-12-04 02:12 | Sun 6 Dec 26 | Sun 20 Dec 26 | Air Europa | €3,030 | €4,215 | €1,185 (+39.1%) |
 | 2026-11-30 13:30 | Mon 7 Dec 26 | Mon 21 Dec 26 | Air Europa | €2,220 | €2,960 | €740 (+33.3%) |
-| 2026-11-26 10:25 | Wed 2 Dec 26 | Wed 16 Dec 26 | Air Europa | €2,220 | €2,905 | €685 (+30.9%) |
+| 2026-11-27 14:23 | Sun 13 Dec 26 | Sun 27 Dec 26 | Air Europa | €1,920 | €2,605 | €685 (+35.7%) |
 
 ## Tracking status
 
-- Air Europa, last 24 h: 24 runs, 3761 prices, 0 errors.
+- Air Europa, last 24 h: 25 runs, 3674 prices, 0 errors.
