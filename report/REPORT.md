@@ -1,29 +1,29 @@
 # Flight prices
 Round trip, 14-day stay, 1 adult, economy. Prices from Google Flights.
 
-_Updated 2026-12-11 07:40 (local time) · 1053 checks since 2026-10-27 · 2401 price changes detected._
+_Updated 2026-12-12 07:37 (local time) · 1077 checks since 2026-10-27 · 2464 price changes detected._
 
 ## Summary
 
-- **Cheapest right now: €815** with Air Europa, Thu 22 Apr 27 → Thu 6 May 27.
-- **Cheapest hour to check:** 07:00, on average -0.2% against that day's median price (45 days of data).
+- **Cheapest right now: €815** with Air Europa, Mon 26 Apr 27 → Mon 10 May 27.
+- **Cheapest hour to check:** 07:00, on average -0.2% against that day's median price (46 days of data).
 - **When prices change:** most drops are detected at 01:00 and most rises at 13:00; by weekday, drops peak on Wednesdays and rises on Wednesdays.
-- **Changes with a reliable time:** 1335 rises and 893 drops over 46 days of tracking.
+- **Changes with a reliable time:** 1379 rises and 912 drops over 47 days of tracking.
 
 ## Cheapest dates right now
 
 | Departure | Return | Airline | Price | Lowest seen | Highest seen |
 |---|---|---|---|---|---|
-| Thu 22 Apr 27 | Thu 6 May 27 | Air Europa | **€815** | €814 | €815 |
-| Fri 23 Apr 27 | Fri 7 May 27 | Air Europa | **€815** | €814 | €815 |
 | Mon 26 Apr 27 | Mon 10 May 27 | Air Europa | **€815** | €814 | €815 |
-| Thu 29 Apr 27 | Thu 13 May 27 | Air Europa | **€815** | €814 | €815 |
-| Fri 30 Apr 27 | Fri 14 May 27 | Air Europa | **€815** | €814 | €815 |
-| Wed 5 May 27 | Wed 19 May 27 | Air Europa | **€815** | €815 | €850 |
-| Fri 7 May 27 | Fri 21 May 27 | Air Europa | **€815** | €814 | €815 |
 | Sun 9 May 27 | Sun 23 May 27 | Air Europa | **€815** | €814 | €815 |
-| Wed 12 May 27 | Wed 26 May 27 | Air Europa | **€815** | €814 | €815 |
-| Thu 13 May 27 | Thu 27 May 27 | Air Europa | **€815** | €814 | €815 |
+| Sun 16 May 27 | Sun 30 May 27 | Air Europa | **€815** | €814 | €815 |
+| Tue 18 May 27 | Tue 1 Jun 27 | Air Europa | **€815** | €814 | €850 |
+| Thu 20 May 27 | Thu 3 Jun 27 | Air Europa | **€815** | €814 | €850 |
+| Sat 22 May 27 | Sat 5 Jun 27 | Air Europa | **€815** | €814 | €815 |
+| Mon 24 May 27 | Mon 7 Jun 27 | Air Europa | **€815** | €814 | €815 |
+| Tue 25 May 27 | Tue 8 Jun 27 | Air Europa | **€815** | €814 | €815 |
+| Wed 26 May 27 | Wed 9 Jun 27 | Air Europa | **€815** | €814 | €815 |
+| Thu 27 May 27 | Thu 10 Jun 27 | Air Europa | **€815** | €814 | €815 |
 
 ## Price by departure date
 
@@ -33,13 +33,13 @@ _Updated 2026-12-11 07:40 (local time) · 1053 checks since 2026-10-27 · 2401 p
 
 | Departure day | Airline | Average | Cheapest | Departures |
 |---|---|---|---|---|
-| Monday | Air Europa | €1,178 | €815 | 32 |
-| Tuesday | Air Europa | €1,082 | €815 | 21 |
-| Wednesday | Air Europa | €1,172 | €815 | 32 |
-| Thursday | Air Europa | €935 | €815 | 19 |
-| Friday | Air Europa | €888 | €815 | 18 |
-| Saturday | Air Europa | €1,060 | €815 | 30 |
-| Sunday | Air Europa | €1,229 | €815 | 33 |
+| Monday | Air Europa | €1,109 | €815 | 20 |
+| Tuesday | Air Europa | €1,052 | €815 | 13 |
+| Wednesday | Air Europa | €1,196 | €815 | 21 |
+| Thursday | Air Europa | €1,113 | €815 | 9 |
+| Friday | Air Europa | €929 | €815 | 10 |
+| Saturday | Air Europa | €1,059 | €815 | 16 |
+| Sunday | Air Europa | €1,196 | €815 | 27 |
 
 _Averages mix seasons: a day that only has flights in low season looks cheaper on average even if it isn't within the same week._
 
@@ -95,4 +95,4 @@ Median of how far above its own minimum each flight is, by days left before depa
 
 ## Tracking status
 
-- Air Europa, last 24 h: 25 runs, 4402 prices, 98 errors.
+- Air Europa, last 24 h: 25 runs, 4344 prices, 197 errors.
